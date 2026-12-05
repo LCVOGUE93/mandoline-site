@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lcvogue93.github.io/mandoline-site/sitemap.xml
