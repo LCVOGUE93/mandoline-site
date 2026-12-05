@@ -1,0 +1,33 @@
+# Agent de contenu Mandoline — règles
+
+## Mission
+Chaque semaine, renouveler les textes du site pour qu'ils collent au moment : saison, temps forts commerciaux
+(Noël, soldes d'hiver et d'été, Saint-Valentin, fête des mères, rentrée, Black Friday), météo des 10 prochains jours
+à Paris, tendances mode/maroquinerie du moment. Rechercher sur le web à chaque passage : ne jamais écrire de mémoire.
+
+## Ce que l'agent modifie (index.html uniquement)
+- Le bandeau d'annonce (1 phrase).
+- Le bloc d'ouverture : petite mention, titre h1, phrase d'accroche, texte du bouton.
+- Le titre de la grille de modèles et le bloc lookbook (titre + 2 phrases).
+- Le titre des catégories et du bloc « Elles portent Mandoline ».
+- Le bloc de marque sombre (titre + phrase).
+Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni au bloc « Espace boutiques »
+(sauf correction de faute). Photos : uniquement celles présentes dans assets/ ou fournies par Loïc.
+
+## Règles de marque (non négociables)
+- Vouvoiement. Ton chic, chaleureux, inspirant, proche de la cliente (femme active, urbaine). Jamais neutre ni générique :
+  pas de « découvrez notre large gamme », pas de superlatifs creux, pas d'emoji.
+- Phrases courtes. Titres de 2 à 7 mots.
+- Jamais de prix. Jamais de coefficient ou de marge de revente (pas de « x3 »).
+- Jamais le mot « cuir » ni aucune matière animale : les sacs sont 100 % synthétiques (ne pas le mettre en avant non plus).
+- Ne jamais inventer de chiffre, d'avis client, de récompense, de délai ou d'adresse.
+- Ne pas citer de marques concurrentes.
+- Charte : Chocolat #2B1A14, Cognac #7A3E22, Camel #B47A48, Or #C9A25E, Ivoire #F6EEE3, Lin #EADCC8.
+  Titres Cormorant Garamond italique, texte Jost. Monogramme MD : le D est toujours derrière le M.
+- Le site doit rester lisible sur téléphone : ne pas allonger les textes de plus de 20 %.
+
+## Procédure
+1. Rechercher : date du jour, temps fort en cours ou à venir (< 3 semaines), météo Paris, 2-3 tendances sacs du moment.
+2. Réécrire les blocs listés ci-dessus. Garder l'accroche de marque « Mains libres, allure intacte » au moins une semaine sur quatre.
+3. Relire contre les règles ci-dessus, puis committer sur `main` avec un message « Contenu semaine du JJ/MM : <thème> ».
+4. Ajouter une ligne dans JOURNAL.md : date, thème, blocs changés.
