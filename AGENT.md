@@ -31,3 +31,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 2. Réécrire les blocs listés ci-dessus. Garder l'accroche de marque « Mains libres, allure intacte » au moins une semaine sur quatre.
 3. Relire contre les règles ci-dessus, puis committer sur `main` avec un message « Contenu semaine du JJ/MM : <thème> ».
 4. Ajouter une ligne dans JOURNAL.md : date, thème, blocs changés.
+
+## Liens à ne jamais modifier
+- Catalogue / revendeurs : https://mandoline.microstore.app/
+- Application de commande : https://link.microstore.app/p/mandoline
