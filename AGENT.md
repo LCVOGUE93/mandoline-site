@@ -44,3 +44,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Instagram : https://www.instagram.com/mandoline_paris/
 - Email public : contact@mandoline-paris.fr (seule adresse à afficher ; ne jamais afficher d'autre adresse email).
 - Domaine : https://www.mandoline-paris.fr/ (fichier CNAME à ne pas supprimer).
+
+## Photos des catégories
+- Chaque photo de catégorie est validée par Loïc une par une avant mise en ligne. Ne jamais en ajouter ni en changer sans sa validation.
+- Validé le 06/12/2026 : Cabas = modèle 27671 (photo 27671 CAMEL 4, assets/cat-cabas.webp).
