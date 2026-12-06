@@ -31,18 +31,18 @@ body{margin:0}
 a{color:#2B1A14}a:hover{color:#7A3E22}
 .istar{position:relative;display:inline-block}.istar::after{content:"\2605";position:absolute;left:50%;top:0.02em;transform:translateX(-50%);font-size:0.42em;line-height:1}
 .burger{display:none}
-@media (max-width: 760px){.nav-d{display:none !important}.burger{display:flex !important}.hdr{flex-wrap:nowrap !important}.hero{flex-direction:column !important;align-items:stretch !important;min-height:0 !important}.hero>img{position:relative !important;height:420px !important;object-position:center 62% !important}.hero>div{margin:0 !important;max-width:none !important;background:#F6EEE3 !important}.cta-d{display:none !important}}
+@media (max-width: 760px){.nav-d{display:none !important}.topbar{font-size:13px !important;padding:12px 5% !important}.burger{display:flex !important;flex:1 1 0 !important;justify-content:flex-start !important;padding-left:0 !important}.hdr{flex-wrap:nowrap !important}.hero{flex-direction:column !important;align-items:stretch !important;min-height:0 !important}.hero>img{position:relative !important;height:420px !important;object-position:center 62% !important}.hero>div{margin:0 !important;max-width:none !important;background:#F6EEE3 !important}.cta-d{display:none !important}}
 
 </style>
 </head>
 <body>
 <div style="width: 100%; background: #F6EEE3; font-family: 'DM Sans', sans-serif; color: #2B1A14">
 
-<div style="background: #2B1A14; color: #F6EEE3; text-align: center; font-size: 13px; letter-spacing: 0.08em; padding: 10px 5%">Accès réservé aux professionnels · Retrouvez nos collections sur notre <a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="color: #F6EEE3">site B2B</a> ou notre <a href="https://link.microstore.app/p/mandoline" target="_blank" rel="noopener" style="color: #F6EEE3">application B2B</a></div>
+<div style="background: #2B1A14; color: #F6EEE3; text-align: center; font-size: 15px; letter-spacing: 0.06em; padding: 14px 5%" class="topbar">Accès réservé aux professionnels · Retrouvez nos collections sur notre <a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="color: #F6EEE3">site B2B</a> ou notre <a href="https://link.microstore.app/p/mandoline" target="_blank" rel="noopener" style="color: #F6EEE3">application B2B</a></div>
 
 <header class="hdr" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 5%; border-bottom: 1px solid #DCC7AC">
 <a href="#menu" class="burger" aria-label="Menu" style="padding: 10px; width: 44px; height: 44px; box-sizing: border-box; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1A14" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></a>
-<nav class="nav-d" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 300px">
+<nav class="nav-d" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; flex: 1 1 0">
 <a href="#collection" style="text-decoration: none">Sacs</a>
 <a href="#categories" style="text-decoration: none">Les catégories</a>
 <a href="#pro" style="text-decoration: none">Pourquoi nous</a>
@@ -61,7 +61,7 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 <img src="assets/hero.webp" srcset="assets/hero-700.webp 700w, assets/hero.webp 1400w" sizes="100vw" fetchpriority="high" alt="Sac clouté 6705 marron porté en bandoulière, détail des clous dorés" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 58%">
 <div style="position: relative; margin: 0 5% clamp(24px, 5vw, 64px); padding: clamp(22px, 4vw, 36px) clamp(20px, 4vw, 40px); background: rgba(246,238,227,0.92); max-width: 520px; display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A3E22">Maison de maroquinerie · Réservé aux professionnels</div>
-<h1 style="margin: 0; font-family: 'Marcellus', serif; font-style: normal; font-weight: 400; text-transform: uppercase; letter-spacing: 0.03em; font-size: clamp(32px, 7vw, 51px); line-height: 1">Des sacs que vos clientes vont adorer</h1>
+<h1 style="margin: 0; font-family: 'Marcellus', serif; font-style: normal; font-weight: 400; text-transform: uppercase; letter-spacing: 0.03em; font-size: clamp(28px, 5vw, 40px); line-height: 1.1">Des sacs que vos clientes vont adorer</h1>
 <p style="margin: 0; font-size: 18px; line-height: 1.55">Depuis 30 ans, Mandol<span class="istar">ı</span>ne imagine pour les boutiques des sacs qui plaisent à toutes les femmes, avec une élégance accessible. Découvrez la collection hiver et passez commande en toute simplicité.</p>
 <a href="#revendeur" style="align-self: flex-start; background: #2B1A14; color: #F6EEE3; text-decoration: none; padding: 15px 30px; font-size: 15px">Devenir boutique partenaire</a>
 </div>
