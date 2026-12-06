@@ -15,7 +15,8 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 (sauf correction de faute). Photos : uniquement celles présentes dans assets/ ou fournies par Loïc.
 
 ## Règles de marque (non négociables)
-- Vouvoiement. Ton chic, chaleureux, inspirant, proche de la cliente (femme active, urbaine). Jamais neutre ni générique :
+- SITE B2B (décision de Loïc, 06/12/2026) : le site s'adresse aux professionnels (boutiques, revendeurs), vente réservée aux pros. Les textes parlent au commerçant (« vos clientes », « votre boutique », « votre vitrine »), jamais directement à la consommatrice. Garder le bandeau « Vente réservée aux professionnels », la section « Pourquoi travailler avec nous » (#pro) et les boutons « Devenir revendeur ».
+- Vouvoiement. Ton chic, chaleureux, inspirant, proche du commerçant et de ses clientes. Jamais neutre ni générique :
   pas de « découvrez notre large gamme », pas de superlatifs creux, pas d'emoji.
 - Phrases courtes. Titres de 2 à 7 mots.
 - Jamais d'esprit « parisienne » ni « style parisien » : Mandoline s'adresse à toutes les femmes, partout, pas à un seul profil de cliente (règle de Loïc, 06/12/2026).
