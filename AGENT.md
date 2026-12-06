@@ -21,6 +21,8 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Phrases courtes. Titres de 2 à 7 mots.
 - Jamais d'esprit « parisienne » ni « style parisien » : Mandoline s'adresse à toutes les femmes, partout, pas à un seul profil de cliente (règle de Loïc, 06/12/2026).
 - Héritage : Mandoline s'appuie sur 30 ans de savoir-faire en maroquinerie (fait donné par Loïc). Le bloc « Notre histoire » (#marque) raconte l'histoire validée par Loïc (atelier fondé par ses parents dans le Marais il y a 30 ans, fabricant puis distributeur puis en ligne, reprise par leur fille) et l'origine du nom : ne pas le supprimer ni le réécrire sans validation. Ne rien ajouter d'autre (pas de dates, noms ou chiffres inventés).
+- Nom de marque : toujours « Mandoline » avec une étoile sur le i (règle de Loïc). Dans le HTML, écrire Mandol<span class="istar">ı</span>ne (i sans point + classe istar qui ajoute l'étoile). Pas de « MANDOLINE » en capitales comme logotype.
+- Photos du site : modèles cloutés de la collection 670X (assets hero, c1-c3, look, ig1-ig3). Ne pas remettre d'anciennes photos.
 - Jamais de prix. Jamais de coefficient ou de marge de revente (pas de « x3 »).
 - Jamais le mot « cuir » ni aucune matière animale : les sacs sont 100 % synthétiques (ne pas le mettre en avant non plus).
 - Ne jamais inventer de chiffre, d'avis client, de récompense, de délai ou d'adresse.

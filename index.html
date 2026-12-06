@@ -29,8 +29,9 @@ html{scroll-behavior:smooth}
 
 body{margin:0}
 a{color:#2B1A14}a:hover{color:#7A3E22}
+.istar{position:relative;display:inline-block}.istar::after{content:"\2605";position:absolute;left:50%;top:0.02em;transform:translateX(-50%);font-size:0.42em;line-height:1}
 .burger{display:none}
-@media (max-width: 760px){.nav-d{display:none !important}.burger{display:flex !important}.hdr{flex-wrap:nowrap !important}.cta-d{display:none !important}}
+@media (max-width: 760px){.nav-d{display:none !important}.burger{display:flex !important}.hdr{flex-wrap:nowrap !important}.hero{flex-direction:column !important;align-items:stretch !important;min-height:0 !important}.hero>img{position:relative !important;height:420px !important;object-position:center 62% !important}.hero>div{margin:0 !important;max-width:none !important;background:#F6EEE3 !important}.cta-d{display:none !important}}
 
 </style>
 </head>
@@ -49,7 +50,7 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 </nav>
 <a href="./" style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none">
 <img loading="lazy" src="assets/logo-ivoire.svg" alt="" style="width: 38px; height: 36px">
-<span style="font-size: 18px; letter-spacing: 0.42em; font-weight: 500; color: #2B1A14">MANDOLINE</span>
+<span style="font-size: 26px; letter-spacing: 0.04em; font-weight: 400; color: #2B1A14; line-height: 1">Mandol<span class="istar">ı</span>ne</span>
 </a>
 <div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 20px; align-items: center; flex: 1 1 0; font-size: 15px">
 <a class="cta-d" href="#showroom" style="text-decoration: none">Showroom</a>
@@ -57,12 +58,12 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 </div>
 </header>
 
-<section style="position: relative; min-height: 640px; display: flex; align-items: flex-end; background: #B47A48; overflow: hidden">
-<img src="assets/p1.webp" srcset="assets/p1-700.webp 700w, assets/p1.webp 1400w" sizes="100vw" fetchpriority="high" alt="Mannequin portant le sac 2871 noir à l'épaule, dans la rue" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+<section class="hero" style="position: relative; min-height: 640px; display: flex; align-items: flex-end; background: #B47A48; overflow: hidden">
+<img src="assets/hero.webp" srcset="assets/hero-700.webp 700w, assets/hero.webp 1400w" sizes="100vw" fetchpriority="high" alt="Sac clouté 6705 marron porté en bandoulière, détail des clous dorés" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 58%">
 <div style="position: relative; margin: 0 5% clamp(24px, 5vw, 64px); padding: clamp(22px, 4vw, 36px) clamp(20px, 4vw, 40px); background: rgba(246,238,227,0.92); max-width: 520px; display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A3E22">Grossiste · Réservé aux professionnels</div>
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: clamp(40px, 7vw, 64px); line-height: 1">Des sacs que vos clientes vont adorer</h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.55">Depuis 30 ans, Mandoline crée pour les boutiques des sacs tendance et accessibles. Découvrez la collection hiver et commandez en quelques clics.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.55">Depuis 30 ans, Mandol<span class="istar">ı</span>ne crée pour les boutiques des sacs tendance et accessibles. Découvrez la collection hiver et commandez en quelques clics.</p>
 <a href="#revendeur" style="align-self: flex-start; background: #2B1A14; color: #F6EEE3; text-decoration: none; padding: 15px 30px; font-size: 15px">Devenir revendeur</a>
 </div>
 </section>
@@ -83,19 +84,19 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 <a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="font-size: 15px">Voir la collection (accès pro)</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px">
-<a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none"><img loading="lazy" src="assets/p1.webp" srcset="assets/p1-700.webp 700w, assets/p1.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac 2871 noir porté, vue de face" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 500">Le 2871</span><span style="color: #5C4334">Noir intense</span></div></a>
-<a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none"><img loading="lazy" src="assets/p2.webp" srcset="assets/p2-700.webp 700w, assets/p2.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac 2871 noir, détail du fermoir doré" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 500">Le 2871</span><span style="color: #5C4334">Noir intense</span></div></a>
-<a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none"><img loading="lazy" src="assets/p3.webp" srcset="assets/p3-700.webp 700w, assets/p3.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac 2871 noir porté, mannequin souriante" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 500">Le 2871</span><span style="color: #5C4334">Noir intense</span></div></a>
+<a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none"><img loading="lazy" src="assets/c1.webp" srcset="assets/c1-700.webp 700w, assets/c1.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac clouté 6705 noir porté en bandoulière" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 500">Le 6705</span><span style="color: #5C4334">Noir</span></div></a>
+<a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none"><img loading="lazy" src="assets/c2.webp" srcset="assets/c2-700.webp 700w, assets/c2.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac clouté 6707 camel porté en bandoulière" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 500">Le 6707</span><span style="color: #5C4334">Camel</span></div></a>
+<a href="https://mandoline.microstore.app/" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none"><img loading="lazy" src="assets/c3.webp" srcset="assets/c3-700.webp 700w, assets/c3.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac clouté 6706 café porté en bandoulière" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px"><span style="font-weight: 500">Le 6706</span><span style="color: #5C4334">Café</span></div></a>
 
 </div>
 </section>
 
 <section id="lookbook" style="display: flex; flex-wrap: wrap; background: #EADCC8">
-<div style="flex: 1 1 480px; min-height: 420px"><img loading="lazy" src="assets/p2.webp" srcset="assets/p2-700.webp 700w, assets/p2.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Mannequin ajustant le fermoir doré du sac 2871" style="width: 100%; height: 100%; min-height: 420px; max-height: 680px; object-fit: cover; display: block"></div>
+<div style="flex: 1 1 480px; min-height: 420px"><img loading="lazy" src="assets/look.webp" srcset="assets/look-700.webp 700w, assets/look.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Détail du sac 6707 camel, rabat et clous dorés" style="width: 100%; height: 100%; min-height: 420px; max-height: 680px; object-fit: cover; display: block"></div>
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: clamp(40px, 6vw, 64px) 6%">
 <div style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #7A3E22">Lookbook</div>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: clamp(34px, 5vw, 48px); line-height: 1.05">Des looks pour inspirer votre vitrine</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6">Une veste en jean, un col roulé, et ce petit sac noir qui change tout. Inspirez-vous de nos mises en scène pour présenter Mandoline à vos clientes.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">Une veste en jean, un col roulé, et ce sac clouté qui change tout. Inspirez-vous de nos mises en scène pour présenter Mandol<span class="istar">ı</span>ne à vos clientes.</p>
 <a href="#lookbook" style="align-self: flex-start; border: 1px solid #2B1A14; text-decoration: none; padding: 14px 28px; font-size: 15px">Voir les looks</a>
 </div>
 </section>
@@ -116,8 +117,8 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 <a href="https://www.instagram.com/mandoline_paris/" target="_blank" rel="noopener" style="font-size: 15px">Suivre @mandoline_paris</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 8px"><img loading="lazy" src="assets/p1.webp" srcset="assets/p1-700.webp 700w, assets/p1.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Le sac 2871 porté" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></div><div style="display: flex; flex-direction: column; gap: 8px"><img loading="lazy" src="assets/p2.webp" srcset="assets/p2-700.webp 700w, assets/p2.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Le sac 2871 porté" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></div>
-<div style="display: flex; flex-direction: column; gap: 8px"><img loading="lazy" src="assets/p3.webp" srcset="assets/p3-700.webp 700w, assets/p3.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Mannequin souriante avec le sac 2871" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><img loading="lazy" src="assets/ig1.webp" srcset="assets/ig1-700.webp 700w, assets/ig1.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac clouté 6703 kaki porté à l'épaule" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></div><div style="display: flex; flex-direction: column; gap: 8px"><img loading="lazy" src="assets/ig2.webp" srcset="assets/ig2-700.webp 700w, assets/ig2.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac 6701 noir porté à l'épaule" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><img loading="lazy" src="assets/ig3.webp" srcset="assets/ig3-700.webp 700w, assets/ig3.webp 1400w" sizes="(max-width: 760px) 100vw, 50vw" alt="Sac clouté 6706 noir porté en bandoulière" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></div>
 
 
 
@@ -129,11 +130,11 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 <img loading="lazy" src="assets/logo-choco.svg" alt="" style="width: 60px; height: 57px">
 <span style="font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; color: #C9A25E">Notre histoire</span>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.15; max-width: 760px">Trente ans d'histoire et d'envies</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">L'histoire de Mandoline commence il y a trente ans, au cœur du Marais, quartier historique des ateliers de maroquinerie. Deux parents y ouvrent leur atelier de fabrication, avec une idée simple : faire de beaux sacs, bien faits, que l'on porte tous les jours. De ces premières années, la maison garde le goût du détail, des lignes justes et du sac comme compagnon du quotidien.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">Au fil du temps, l'atelier devient distributeur et accompagne les boutiques, saison après saison. Puis leur fille reprend le flambeau. Elle donne aux collections un souffle plus moderne, sans jamais renoncer à la qualité, en s'appuyant sur tout le savoir-faire transmis. Aujourd'hui, Mandoline s'ouvre aussi en ligne, pour être toujours plus proche de vous.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">L'histoire de Mandol<span class="istar">ı</span>ne commence il y a trente ans, au cœur du Marais, quartier historique des ateliers de maroquinerie. Deux parents y ouvrent leur atelier de fabrication, avec une idée simple : faire de beaux sacs, bien faits, que l'on porte tous les jours. De ces premières années, la maison garde le goût du détail, des lignes justes et du sac comme compagnon du quotidien.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">Au fil du temps, l'atelier devient distributeur et accompagne les boutiques, saison après saison. Puis leur fille reprend le flambeau. Elle donne aux collections un souffle plus moderne, sans jamais renoncer à la qualité, en s'appuyant sur tout le savoir-faire transmis. Aujourd'hui, Mandol<span class="istar">ı</span>ne s'ouvre aussi en ligne, pour être toujours plus proche de vous.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">Une conviction n'a pas changé : le style doit rester accessible, sans compromis sur la qualité. Des formes, des couleurs et des textures qui affirment une personnalité, et qui trouvent naturellement leur place dans la vie de vos clientes.</p>
-<h3 style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 28px; color: #C9A25E">Pourquoi Mandoline ?</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">Comme l'instrument, un sac se porte tout près de soi. On le choisit pour ses courbes, on l'aime pour sa présence. Le luthier et le maroquinier partagent d'ailleurs le même geste : tracer, couper, assembler, piquer chaque couture comme on tend une corde. Mandoline, c'est cette musique discrète qui vous accompagne, du premier café au dernier verre.</p>
+<h3 style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 28px; color: #C9A25E">Pourquoi Mandol<span class="istar">ı</span>ne ?</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; max-width: 680px">Comme l'instrument, un sac se porte tout près de soi. On le choisit pour ses courbes, on l'aime pour sa présence. Le luthier et le maroquinier partagent d'ailleurs le même geste : tracer, couper, assembler, piquer chaque couture comme on tend une corde. Mandol<span class="istar">ı</span>ne, c'est cette musique discrète qui vous accompagne, du premier café au dernier verre.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(20px, 5vw, 64px); margin-top: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 40px; color: #C9A25E">30 ans</span><span style="font-size: 14px; letter-spacing: 0.08em">de savoir-faire</span></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 40px; color: #C9A25E">2 générations</span><span style="font-size: 14px; letter-spacing: 0.08em">d'une même passion</span></div>
@@ -166,7 +167,7 @@ a{color:#2B1A14}a:hover{color:#7A3E22}
 <div style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 30px">Restons en lien</span><span style="line-height: 1.5">Nouveautés et invitations au showroom : suivez-nous sur <a href="https://www.instagram.com/mandoline_paris/" target="_blank" rel="noopener">Instagram</a>, ou écrivez-nous à <a href="mailto:contact@mandoline-paris.fr">contact@mandoline-paris.fr</a>.</span>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #5C4334"><span style="letter-spacing: 0.32em; color: #2B1A14">MANDOLINE</span><a href="https://www.instagram.com/mandoline_paris/" target="_blank" rel="noopener">Instagram @mandoline_paris</a><span>Vente exclusivement réservée aux professionnels · Showroom : 27 rue de la Haie Coq, 93300 Aubervilliers · © 2026 Mandoline</span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #5C4334"><span style="font-size: 18px; letter-spacing: 0.04em; color: #2B1A14">Mandol<span class="istar">ı</span>ne</span><a href="https://www.instagram.com/mandoline_paris/" target="_blank" rel="noopener">Instagram @mandoline_paris</a><span>Vente exclusivement réservée aux professionnels · Showroom : 27 rue de la Haie Coq, 93300 Aubervilliers · © 2026 Mandol<span class="istar">ı</span>ne</span></div>
 </footer>
 </div>
 
