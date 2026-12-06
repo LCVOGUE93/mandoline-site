@@ -48,4 +48,4 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 
 ## Photos des catégories
 - Chaque photo de catégorie est validée par Loïc une par une avant mise en ligne. Ne jamais en ajouter ni en changer sans sa validation.
-- Validé le 06/12/2026 : Cabas = modèle 27671 (photo 27671 CAMEL 4, assets/cat-cabas.webp).
+- Validé le 06/12/2026 : Porté épaule = 6703 KAKI 1 (cat-epaule), Bandoulière = 6707 CAMEL 3 (cat-bandouliere), Porté main = 27728 BROWN 3 (cat-main), Cabas = 27671 CAMEL 4 (cat-cabas).
