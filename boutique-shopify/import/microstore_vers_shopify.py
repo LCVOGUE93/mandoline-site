@@ -4,14 +4,14 @@
 Usage :
   1. Dans Google Sheets, ouvrir l'onglet (ex. SYNTHE HIVER 2026) puis
      Fichier > Télécharger > Valeurs séparées par des virgules (.csv).
-  2. python3 microstore_vers_shopify.py "SYNTHE HIVER 2026.csv" shopify-produits.csv [--coef 3.5] [--photos photos.csv]
+  2. python3 microstore_vers_shopify.py "SYNTHE HIVER 2026.csv" shopify-produits.csv [--coef 4] [--photos photos.csv]
 
 Ce que fait le script :
   - un produit Shopify par référence, une variante par couleur (option « Couleur ») ;
   - ignore la ligne « TOUTES LES COULEURS » et les couleurs dont le stock Microstore vaut 0 ;
   - écarte tout ce qui n'est pas Mandoline grand public : composition ou catégorie « cuir »,
     emballages, chaussettes ;
-  - prix public = prix de gros x coef (3,5 décidé par Loïc le 06/12/2026), arrondi au ,90 le plus proche (à valider par Loïc) ;
+  - prix public = prix de gros x coef (4 décidé par Loïc le 06/12/2026), arrondi au ,90 le plus proche (à valider par Loïc) ;
   - le prix d'achat (colonne « Prix d'achat ») part dans « Cost per item » (coût, jamais affiché) ;
   - dimensions : reprises d'une colonne « Dimensions » si elle existe dans l'onglet ;
   - vente à la commande : stock non suivi dans Shopify (décision de Loïc, 06/12/2026) ;
@@ -244,7 +244,7 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("entree")
     a.add_argument("sortie")
-    a.add_argument("--coef", type=float, default=3.5, help="coefficient prix public / prix de gros (indicatif)")
+    a.add_argument("--coef", type=float, default=4.0, help="coefficient prix public / prix de gros (indicatif)")
     a.add_argument("--photos", help="CSV reference,url,alt des photos hébergées")
     args = a.parse_args()
     photos = lire_photos(args.photos)
