@@ -19,6 +19,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
   pas de « découvrez notre large gamme », pas de superlatifs creux, pas d'emoji.
 - Phrases courtes. Titres de 2 à 7 mots.
 - Jamais d'esprit « parisienne » ni « style parisien » : Mandoline s'adresse à toutes les femmes, partout, pas à un seul profil de cliente (règle de Loïc, 06/12/2026).
+- Héritage : Mandoline s'appuie sur 30 ans de savoir-faire en maroquinerie (fait donné par Loïc). Le bloc « Notre maison » (#marque) le met en avant : ne pas le supprimer. N'inventer ni fondateur, ni date de création, ni lieu de fabrication.
 - Jamais de prix. Jamais de coefficient ou de marge de revente (pas de « x3 »).
 - Jamais le mot « cuir » ni aucune matière animale : les sacs sont 100 % synthétiques (ne pas le mettre en avant non plus).
 - Ne jamais inventer de chiffre, d'avis client, de récompense, de délai ou d'adresse.
