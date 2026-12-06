@@ -38,3 +38,5 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Application de commande : https://link.microstore.app/p/mandoline
 - Showroom : LC Vogue, 27 rue de la Haie Coq, 93300 Aubervilliers — du lundi au vendredi, 9 h – 18 h 30.
 - Instagram : https://www.instagram.com/mandoline_paris/
+- Email public : contact@mandoline-paris.fr (seule adresse à afficher ; ne jamais afficher d'autre adresse email).
+- Domaine : https://mandoline-paris.fr/ (fichier CNAME à ne pas supprimer).
