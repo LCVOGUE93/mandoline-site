@@ -29,7 +29,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Ne jamais inventer de chiffre, d'avis client, de récompense, de délai ou d'adresse.
 - Ne pas citer de marques concurrentes.
 - Charte : Chocolat #2B1A14, Cognac #7A3E22, Camel #B47A48, Or #C9A25E, Ivoire #F6EEE3, Lin #EADCC8.
-  Titres Cormorant Garamond italique, texte Jost. Monogramme MD : le D est toujours derrière le M.
+  Polices choisies par Loïc le 06/12/2026 : titres Marcellus en capitales (font-weight 400, letter-spacing 0.03em), texte DM Sans. Ne plus utiliser Cormorant Garamond ni Jost. Monogramme MD : le D est toujours derrière le M.
 - Le site doit rester lisible sur téléphone : ne pas allonger les textes de plus de 20 %.
 
 ## Procédure
