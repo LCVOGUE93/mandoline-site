@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mandoline-paris.fr/sitemap.xml
+Sitemap: https://www.mandoline-paris.fr/sitemap.xml
