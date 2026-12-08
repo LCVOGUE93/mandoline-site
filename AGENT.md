@@ -25,7 +25,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Nom de marque : toujours « Mandoline » avec une étoile sur le i (règle de Loïc). Dans le HTML, écrire Mandol<span class="istar">ı</span>ne (i sans point + classe istar qui ajoute l'étoile). Pas de « MANDOLINE » en capitales comme logotype.
 - Photos du site : modèles cloutés de la collection 670X (assets hero, c1-c3, look, ig1-ig3). Ne pas remettre d'anciennes photos.
 - Jamais de prix. Jamais de coefficient ou de marge de revente (pas de « x3 »).
-- Jamais le mot « cuir » ni aucune matière animale : les sacs sont 100 % synthétiques (ne pas le mettre en avant non plus).
+- Jamais le mot « cuir » ni aucune matière animale : les sacs sont 100 % synthétiques (depuis le 08/12/2026 : le présenter comme un choix positif, liberté de couleurs et de finitions, un sac pour chaque style chaque jour, la qualité tient à la forme et aux finitions ; ne jamais promettre de résistance à la pluie ni de durée, cela dépend des matières).
 - Ne jamais inventer de chiffre, d'avis client, de récompense, de délai ou d'adresse.
 - Ne pas citer de marques concurrentes.
 - Charte : Chocolat #2B1A14, Cognac #7A3E22, Camel #B47A48, Or #C9A25E, Ivoire #F6EEE3, Lin #EADCC8.
@@ -34,7 +34,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 
 ## Procédure
 1. Rechercher : date du jour, temps fort en cours ou à venir (< 3 semaines), météo Paris, 2-3 tendances sacs du moment.
-2. Réécrire les blocs listés ci-dessus. Garder l'accroche de marque « Mains libres, allure intacte » au moins une semaine sur quatre.
+2. Réécrire les blocs listés ci-dessus. Accroche de marque choisie par Loïc le 08/12/2026 : « À chaque envie, son sac » (remplace « Mains libres, allure intacte », jugée trop tournée vers la praticité et la bandoulière ; ne plus l'utiliser). Accroches d'alternance autorisées : « Un sac pour chaque jour, un style pour chacune », « Le sac qui donne le ton », « Trente ans d'envies, un sac pour chacune », « L'élégance se porte tous les jours ».
 3. Relire contre les règles ci-dessus, puis committer sur `main` avec un message « Contenu semaine du JJ/MM : <thème> ».
 4. Ajouter une ligne dans JOURNAL.md : date, thème, blocs changés.
 
