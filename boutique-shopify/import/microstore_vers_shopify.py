@@ -86,7 +86,7 @@ MATIERES = {
 
 ACCROCHES = {
     "Cabas": "Assez grand pour toute une journée, assez beau pour le soir.",
-    "Bandoulière": "Mains libres, allure intacte : il vous suit partout, sans jamais peser.",
+    "Bandoulière": "Il vous suit partout, sans jamais vous encombrer.",
     "Porté main": "Une ligne nette qui donne du caractère à la tenue la plus simple.",
     "Porté épaule": "Il se glisse à l'épaule et accompagne le rythme de vos journées.",
     None: "Une pièce pensée pour être portée tous les jours, et assez belle pour se l'offrir sans attendre une occasion.",
