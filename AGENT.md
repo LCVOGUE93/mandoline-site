@@ -52,3 +52,5 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 
 ## Références produits
 - Décision de Loïc (06/12/2026) : pour l'instant, ne jamais afficher les références des sacs (6705, A-781…) dans les textes visibles du site ni sur Instagram. Nommer les sacs par leur forme et leur couleur (« La besace cloutée », « couleur camel »).
+
+- Étoile du nom (demande de Loïc, 08/12/2026) : l'étoile doit toujours être nettement détachée du i, jamais collée, y compris dans les titres en capitales (règle CSS `.istar`, avec un réglage plus haut pour les titres en majuscules). Vérifier à l'œil après tout changement de police ou de taille.
