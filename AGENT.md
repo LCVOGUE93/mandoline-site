@@ -34,7 +34,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 
 ## Procédure
 1. Rechercher : date du jour, temps fort en cours ou à venir (< 3 semaines), météo Paris, 2-3 tendances sacs du moment.
-2. Réécrire les blocs listés ci-dessus. Accroche de marque choisie par Loïc le 08/12/2026 : « À chaque envie, son sac » (remplace « Mains libres, allure intacte », jugée trop tournée vers la praticité et la bandoulière ; ne plus l'utiliser). Accroches d'alternance autorisées : « Un sac pour chaque jour, un style pour chacune », « Le sac qui donne le ton », « Trente ans d'envies, un sac pour chacune », « L'élégance se porte tous les jours ».
+2. Réécrire les blocs listés ci-dessus. Accroche de marque choisie par Loïc le 08/12/2026 : « À chaque envie, son sac » (remplace « Mains libres, allure intacte », jugée trop tournée vers la praticité et la bandoulière ; ne plus l'utiliser). Accroches d'alternance autorisées : « Un sac pour chaque jour, un style pour chacune », « Le sac qui donne le ton », « Trente ans d'envies, un sac pour chacune », « L'élégance se porte tous les jours », et deux accroches musicales ajoutées par Loïc le 08/12/2026 : « Chaque jour, un nouvel air », « La petite musique de vos journées ».
 3. Relire contre les règles ci-dessus, puis committer sur `main` avec un message « Contenu semaine du JJ/MM : <thème> ».
 4. Ajouter une ligne dans JOURNAL.md : date, thème, blocs changés.
 
