@@ -9,12 +9,13 @@ Sorties :
 
 Règles appliquées (AGENT.md + mémoire projet) : vouvoiement, ton chic et chaleureux, jamais
 « cuir » ni matière animale, synthétique présenté comme un choix, aucune promesse non vérifiée
-(pas d'imperméabilité, pas de dimensions inventées), pas d'emoji, pas de marque concurrente.
+(pas d'imperméabilité ; dimensions relevées sur les photos catalogue Dropbox, jamais inventées), pas d'emoji, pas de marque concurrente.
 Prix public = prix de gros x 4, arrondi au ,90 le plus proche (décision du 06/12/2026).
 
 Usage : python3 generer_fiches.py [--coef 4] [--refs 88332,2871,...]
 """
 import argparse
+import json
 import csv
 import hashlib
 import re
@@ -36,7 +37,7 @@ COULEURS = {
 
 # Corrections de libellés (orthographe, accords, mots interdits)
 CORRECTIONS = [
-    (r"imitation croûte de cuir", "effet suédé"),
+    (r"imitation croûte de cuir", "toucher velouté"),
     (r"effet cuir épais", "effet grainé épais"),
     (r"\bcuir\b", ""),
     (r"suèdine", "suédine"),
@@ -144,7 +145,7 @@ DETAILS = [
     (r"délavé", "Son effet délavé lui donne une allure décontractée."),
     (r"surpiqûres", "Des surpiqûres soulignent sa ligne."),
     (r"empiècements|bi-matière", "Le jeu de matières lui donne de la profondeur."),
-    (r"effet suédé|façon suédine|toucher suédine", "Son effet suédé offre un toucher doux et mat."),
+    (r"toucher velouté|façon suédine|toucher suédine", "Son toucher velouté apporte douceur et profondeur à la couleur."),
     (r"pompon", "Un pompon pour la touche de fantaisie."),
     (r"protège-lunettes", "Il est accompagné d'un porte-clés protège-lunettes."),
     (r"porte-clés", "Un porte-clés l'accompagne."),
@@ -176,7 +177,7 @@ MATIERES = {
 CAPSULES = [
     (r"tress", "Tressé"), (r"clouté|clous", "Clouté"), (r"franges", "Franges"),
     (r"python|reptile|léopard|imprimé animal", "Imprimé animal"),
-    (r"moumoute|doudoune|velours", "Matières douces"), (r"suédine|suédé", "Effet suédé"),
+    (r"moumoute|doudoune|velours", "Matières douces"), (r"suédine|velouté", "Toucher velouté"),
 ]
 
 MOTS_INTERDITS = [r"\bcuir\b", r"caractère", r"grossiste", r"revendeur", r"pas cher", r"parisien", r"mains libres, allure intacte", r"imperméable",
@@ -284,9 +285,20 @@ def coloris_phrase(couleurs, ref):
 
 def matiere(compo, nom):
     n = nom.lower()
-    if re.search(r"effet suédé|façon suédine|toucher suédine", n) and compo == "Synthétique":
-        return "Matière synthétique effet suédé"
+    if re.search(r"toucher velouté|façon suédine|toucher suédine", n) and compo == "Synthétique":
+        return "Matière synthétique au toucher velouté"
     return MATIERES.get(compo, "Matière synthétique")
+
+
+DIMS_FICHIER = ICI / "dimensions-catalogue-hiver-2026.json"
+_DIMS = {re.sub(r"\(.*\)", "", k): v for k, v in json.load(open(DIMS_FICHIER, encoding="utf-8")).items()} \
+    if DIMS_FICHIER.exists() else {}
+
+
+def dimensions(ref):
+    """Dimensions lues sur la photo catalogue Dropbox (/_2026 HIVER/Catalogue), dans l'ordre de la photo."""
+    d = _DIMS.get(ref)
+    return " × ".join(d) + " cm" if d else "[à compléter]"
 
 
 def prix_public(gros, coef):
@@ -324,7 +336,7 @@ def fiche(p, coef):
     if porte and porte != "Sac de voyage":
         puces.append("Se porte : " + {"Porté épaule": "à l'épaule", "Bandoulière": "en bandoulière",
                                        "Porté main": "à la main", "Cabas": "à l'épaule ou à la main"}[porte])
-    puces += [f"Matière : {mat}", f"Coloris : {', '.join(couleurs)}", "Dimensions : [à compléter]",
+    puces += [f"Matière : {mat.replace('Matière synthétique', 'Synthétique')}", f"Coloris : {', '.join(couleurs)}", f"Dimensions : {dimensions(p['ref'])}",
               f"Référence : {p['ref']}"]
     dets = dets + [coloris_phrase(couleurs, p["ref"])]
     corps = f"<p>{accroche}</p><p>{' '.join(dets)}</p>"
@@ -380,7 +392,7 @@ def ecrire_xlsx(fiches, ecartes, chemin):
             "Accroche", "Détails", "Matière", "Coloris", "Collections (tags)", "À vérifier", "OK / corrections de Loïc"]
     ws.append(cols)
     for fi in fiches:
-        verif = ["dimensions"] + (["mot interdit : " + ", ".join(fi["alertes"])] if fi["alertes"] else [])
+        verif = (["dimensions"] if "compléter" in dimensions(fi["ref"]) else []) + (["mot interdit : " + ", ".join(fi["alertes"])] if fi["alertes"] else [])
         if fi["nom"].lower() != fi["nom_source"].lower():
             verif.append("titre corrigé")
         ws.append([fi["ref"], fi["titre"], fi["nom_source"], fi["type"], fi["porte"],
