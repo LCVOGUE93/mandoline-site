@@ -336,7 +336,7 @@ def fiche(p, coef):
     if porte and porte != "Sac de voyage":
         puces.append("Se porte : " + {"Porté épaule": "à l'épaule", "Bandoulière": "en bandoulière",
                                        "Porté main": "à la main", "Cabas": "à l'épaule ou à la main"}[porte])
-    puces += [f"Matière : {mat.replace('Matière synthétique', 'Synthétique')}", f"Coloris : {', '.join(couleurs)}", f"Dimensions : {dimensions(p['ref'])}",
+    puces += [f"Matière : {re.sub(r'^Matière (synthétique|doudoune)', lambda m: m.group(1).capitalize(), mat)}", f"Coloris : {', '.join(couleurs)}", f"Dimensions : {dimensions(p['ref'])}",
               f"Référence : {p['ref']}"]
     dets = dets + [coloris_phrase(couleurs, p["ref"])]
     corps = f"<p>{accroche}</p><p>{' '.join(dets)}</p>"
