@@ -1,0 +1,239 @@
+ref|nom|prix_gros|categorie|matiere|theme|poids|achat|couleurs_en_stock
+555|Porte-monnaie avec rangements pour monnaie et cartes|6,5|PORTE-FEUILLES|Synthétique||217||BLACK/CAMEL/COFFEE
+556|Porte-monnaie avec rangements pour monnaie et cartes, aimanté|6,5|PORTE-FEUILLES|Synthétique||217||BLACK/CAMEL/PRUNE/GREY/BROWN/KAKI/COFFEE/NAVY
+557|Porte-feuille avec rangements pour monnaie et cartes|7|PORTE-FEUILLES|Synthétique||233||BLACK/PRUNE/GREY/BROWN/KAKI/COFFEE/NAVY
+558|Porte-feuille avec rangements pour monnaie et cartes|7,5|PORTE-FEUILLES|Synthétique||250||
+559|Porte-monnaie avec porte-cartes|6,5|PORTE-FEUILLES|Synthétique||217||BLACK/ORANGE/CAMEL/PETROLE/BROWN/COFFEE
+560|Porte-feuille imprimé python avec porte-cartes|7,5|PORTE-FEUILLES|Synthétique||250||BLACK/BROWN/KAKI
+561|Porte-monnaie python avec rangements pour monnaie et cartes|6,5|PORTE-FEUILLES|Synthétique||217||
+562|Porte-feuille avec rangements pour monnaie et cartes|7|PORTE-FEUILLES|Synthétique||233||
+563|Porte-monnaie avec rangements pour monnaie et cartes|6,5|PORTE-FEUILLES|Synthétique||217||
+2322|Besace avec rabat|12,5|BESACES|Synthétique||417||BLACK/GRENAT/MOKA/PRUNE/COFFEE
+2352|Besace rectangulaire|13|BESACES|Synthétique||433||BLACK/TAUPE
+2371|Besace demi-lune à franges|15|BESACES|Synthétique||500||
+2811|Sac porté épaule en vinyle format A4|15|FORMATS A4|Synthétique||500||BLACK/BRIQUE/RED/CAMEL/PRUNE/BROWN/COFFEE
+2821|Sac fourre-tout suèdine|15|SACS DE VOYAGE 48H|Synthétique||500||BLACK/CAMEL/TAUPE/PRUNE/BROWN/COFFEE
+2822|Sac fourre-tout suèdine|15|SACS DE VOYAGE 48H|Synthétique||500||BLACK/TAUPE/BROWN/CAMEL/PRUNE/COFFEE
+2831|Sac trapèze porté épaule format A4|15,5|FORMATS A4|Synthétique||517||BLACK/CAMEL/TAUPE/BROWN/PRUNE/COFFEE/NAVY
+2841|Sac porté épaule python|15,5|SACS À MAIN|Synthétique||517||BLACK/TAUPE/CAMEL/PRUNE/GREEN/COFFEE/GREY
+2851|Sac porté épaule|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/RED/PRUNE/COFFEE/GREEN/NAVY
+2861|Besace cloutée|12,5|BESACES|Synthétique||417||BLACK/CAMEL/BROWN/COFFEE
+2862|Besace cloutée en demi-lune avec pompon|13,5|BESACES|Synthétique||450||BLACK/KAKI
+2871|Sac porté épaule à rabat avec fermoir|14|SACS À MAIN|Synthétique||467||BLACK/KAKI/NAVY
+2872|Besace avec rabat|13|BESACES|Synthétique||433||BLACK/CAMEL
+2881|Sac porté épaule avec pochette intérieure en vinyle|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/BRIQUE/BROWN/COFFEE
+2882|Sac en vinyle porté épaule avec porte-monnaie|15,5|SACS À MAIN|Synthétique||517||BLACK/BRIQUE/RED/CAMEL/BROWN/COFFEE
+2883|Sac demi-lune en vinyle porté épaule|13,5|SACS À MAIN|Synthétique||450||BLACK
+2884|Besace en vinyle avec rabat, comporte plusieurs compartiments|13|BESACES|Synthétique||433||BLACK/CAMEL/BROWN/COFFEE
+2885|Besace structurée avec bandoulière|13|BESACES|Synthétique||433||BLACK/BRIQUE/CAMEL/RED/COFFEE
+2891|Sac porté épaule avec empiècements|15|SACS À MAIN|Synthétique||500||BLACK/SABLE/TAUPE/CAMEL/PRUNE/COFFEE/MOKA
+2892|Pochette téléphone avec empiècements|7,5|POCHETTES TÉLÉPHONE|Synthétique||250||BLACK/CAMEL/TAUPE/SABLE/PRUNE/MOKA/COFFEE
+3933|Pochette téléphone moumoute|7,5|POCHETTES TÉLÉPHONE|Moumoute||250||WHITE/FUCHSIA/CANARD/CAMEL
+3934|Pochette téléphone|7,5|POCHETTES TÉLÉPHONE|Moumoute||250||LEO.CAMEL/WHITE/FUCHSIA/CANARD/CAMEL
+3978|Sac bandoulière avec zip devant, velours côtelé|13,5|BESACES|Velours côtelé||450||
+4201|Besace avec empiècements|14|BESACES|Synthétique||467||BLACK/CAMEL/MOKA/TAUPE/SABLE/PRUNE/COFFEE
+4202|Besace à rabat avec franges|13,5|BESACES|Synthétique||450||BLACK/CAMEL/MOKA/TAUPE/SABLE/COFFEE
+4203|Sac porté épaule bi-matière|14,5|SACS À MAIN|Synthétique||483||BLACK/CAMEL/TAUPE/SABLE/PRUNE/MOKA/COFFEE
+4211|Sac hobo bi-matière imprimé reptile|14|SACS À MAIN|Synthétique||467||BLACK/CAMEL/MOKA/KAKI/COFFEE/PRUNE
+4212|Besace bi-matière imprimé reptile|12|BESACES|Synthétique||400||BLACK/MOKA/CAMEL/PRUNE/KAKI/COFFEE
+4221|Besace avec 2 zips devant|12|BESACES|Synthétique||400||BLACK/CAMEL/GREY/COFFEE/NAVY
+4231|Sac shopping imprimé tressé|14,5|SACS À MAIN|Synthétique|LES SACS TRESSES|483||BLACK/CAMEL/GRENAT/TAUPE/BROWN/COFFEE
+4232|Sac shopping imprimé tressé|14|SACS À MAIN|Synthétique|LES SACS TRESSES|467||BLACK/GRENAT/BROWN/COFFEE/CAMEL/TAUPE
+4241|Sac baguette bi-matière à motif losanges|14,5|SACS À MAIN|Synthétique||483||BLACK/COFFEE/CAMEL/PRUNE
+4242|Besace bi-matière à motif losanges|14|BESACES|Synthétique||467||BLACK/PRUNE/CAMEL/TAUPE
+6109|Sac besace avec fermoir métal|12|BESACES|Synthétique||400||
+6113|Pochette avec anneau sur le rabat|8,5|POCHETTES|Synthétique||283||BLACK/BRIQUE/CAMEL/TAUPE/PRUNE/KAKI/GREEN/NAVY
+6341|Sac 48H zips sur les côtés|16,5|SACS DE VOYAGE 48H|Synthétique||550||BLACK/TAUPE
+6342|Sac 48H poche sur le devant|16,5|SACS DE VOYAGE 48H|Synthétique||550||BLACK/CAMEL/TAUPE
+6343|Sac 48h avec poche devant|18,5|SACS DE VOYAGE 48H|Synthétique||617||BLACK/TAUPE
+6344|Sac 48h avec poche devant|17,5|SACS DE VOYAGE 48H|Synthétique||583||BLACK/S.TAUPE/TAUPE/CAMEL
+6345|Sac de voyage 48h avec sangles décoratives|16,5|SACS DE VOYAGE 48H|Synthétique||550||BLACK/CAMEL/TAUPE/PRUNE/GREEN/NAVY/MOKA/COFFEE
+6535|Besace avec détail imprimé animal avec pochette intérieure|14,5|BESACES|Synthétique|IMPRIMES ANIMAL|483||
+6564|Sac porté bandoulière avec déco anneau|13,5|BESACES|Synthétique|LES "SUÉDINE"|450||BLACK/COFFEE/CAMEL/TAUPE/GREY/BLUE/KAKI
+6571|Hobo bag réversible, double sacs, motifs léopard|16|SACS À MAIN|Synthétique|IMPRIMES ANIMAL|533||CAMEL/BEIGE/COFFEE
+6572|Hobo bag, double sacs, motifs léopard|16|SACS À MAIN|Synthétique|IMPRIMES ANIMAL|533||CAMEL/BEIGE
+6581|Besace demi-lune matelassée avec rabat à fermoir|12,5|BESACES|Synthétique||417||
+6582|Besace carré matelassée avec rabat à fermoir|12,5|BESACES|Synthétique||417||
+6583|Pochette téléphone matelassée avec rabat à fermoir|7,5|POCHETTES TÉLÉPHONE|Synthétique||250||BLACK/BEIGE/CAMEL/BROWN/COFFEE/GREY
+6701|Sac porté épaule clouté format A4|15,5|FORMATS A4|Synthétique||517||GREY/NAVY
+6702|Sac porté épaule clouté|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/BROWN/PRUNE/KAKI/GREY/COFFEE/NAVY
+6703|Sac porté épaule clouté|15,5|SACS À MAIN|Synthétique||517||BLACK/BROWN/PRUNE/CAMEL/COFFEE/KAKI/GREY/NAVY
+6704|Besace avec zip sur le devant|14,5|BESACES|Synthétique||483||BLACK/CAMEL/BROWN/COFFEE/GREY/NAVY
+6705|Besace cloutée|14|BESACES|Synthétique||467||BLACK/CAMEL/PRUNE/BROWN/COFFEE/GREY/KAKI/NAVY
+6706|Besace demi-lune cloutée|13|BESACES|Synthétique||433||BLACK/BROWN/KAKI/COFFEE/GREY/NAVY
+6707|Besace à rabat cloutée|13|BESACES|Synthétique||433||BLACK/BROWN/GREY/COFFEE
+6708|Pochette cloutée|9|POCHETTES|Synthétique||300||BLACK/CAMEL/PRUNE/BROWN/KAKI/NAVY/GREY/COFFEE
+6711|Sac verni porté épaule avec pochette intérieure|15,5|SACS À MAIN|Synthétique||517||BLACK/KAKI/MOKA/BROWN/NAVY
+6712|Sac verni porté épaule avec pochette intérieure|14,5|SACS À MAIN|Synthétique||483||BLACK/MOKA/BROWN/KAKI/COFFEE/NAVY
+6713|Sac verni demi lune porté épaule|14,5|SACS À MAIN|Synthétique||483||BLACK/NAVY
+6721|Sac trapèze porté épaule avec pochette intérieure|15|SACS À MAIN|Synthétique||500||BLACK/MOUTARDE/ORANGE/CAMEL/TAUPE/PETROLE/BROWN/PRUNE/COFFEE
+6722|Sac porté épaule avec porte-clé|14,8|SACS À MAIN|Synthétique||493||BLACK/CAMEL/MOUTARDE/ORANGE/TAUPE/PETROLE/BROWN/PRUNE/COFFEE
+6723|Sac porté épaule avec porte-clé protège lunette|14,8|SACS À MAIN|Synthétique||493||BLACK/MOUTARDE/BROWN/TAUPE/CAMEL/PETROLE/COFFEE
+6724|Sac hobo avec porte-clé|14,8|SACS À MAIN|Synthétique||493||BLACK/MOUTARDE/ORANGE/CAMEL/PETROLE/TAUPE/BROWN/PRUNE/COFFEE
+6725|Sac porté épaule avec languette|13,8|SACS À MAIN|Synthétique||460||BLACK/MOUTARDE/ORANGE/TAUPE/CAMEL/PETROLE/BROWN/PRUNE/COFFEE
+6726|Besace avec rabat|13|BESACES|Synthétique||433||BLACK/MOUTARDE/ORANGE/CAMEL/TAUPE/BROWN/PETROLE/PRUNE/COFFEE
+6731|Sac porté épaule clouté en suédine|16|SACS À MAIN|Suédine||533||BLACK/CAMEL/MOKA/TAUPE/KAKI/COFFEE/PRUNE/NAVY
+6732|Sac porté épaule clouté en suédine|15,5|SACS À MAIN|Suédine||517||BLACK/CAMEL/MOKA/TAUPE/KAKI/PRUNE
+6733|Besace multipoche clouté en suédine|14,5|BESACES|Suédine||483||BLACK/CAMEL/MOKA/TAUPE/KAKI/COFFEE/PRUNE/NAVY
+6734|Besace multipoche clouté en suédine|13,5|BESACES|Suédine||450||BLACK/MOKA/CAMEL/TAUPE/COFFEE
+6735|Pochette cloutée en suédine|9,5|POCHETTES|Suédine||317||MOKA
+6741|Sac porté épaule format A4 avec sangles décoratives|15,5|FORMATS A4|Synthétique|SACS FORMAT A4|517||BLACK/CAMEL/TAUPE/GREEN/MOKA/PRUNE/COFFEE/NAVY
+6742|Sac porté épaule avec sangles décoratives|15,5|SACS À MAIN|Synthétique||517||BLACK/GREEN/CAMEL/TAUPE/PRUNE/MOKA/COFFEE/NAVY
+6743|Besace avec sangles décoratives|12,5|BESACES|Synthétique||417||BLACK/CAMEL/TAUPE/MOKA/PRUNE/GREEN/COFFEE/NAVY
+6744|Pochette avec sangles décoratives|9|POCHETTES|Synthétique||300||BLACK/TAUPE/NAVY/CAMEL/GREEN/MOKA/PRUNE/COFFEE
+6751|Besace demi-lune bandoulière cloutée|14|BESACES|Synthétique||467||BLACK/MOUTARDE/CAMEL/PRUNE/MOKA/GREEN/TAUPE/COFFEE/NAVY
+6752|Besace multizip|14|BESACES|Synthétique||467||BLACK/MOUTARDE/CAMEL/TAUPE/GREEN/PRUNE/MOKA/NAVY/COFFEE
+6753|Besace zip sur le devant|13|BESACES|Synthétique||433||BLACK/MOUTARDE/CAMEL/TAUPE/GREEN/PRUNE/MOKA/COFFEE/NAVY
+6754|Besace avec rabat|12|BESACES|Synthétique||400||BLACK/TAUPE/MOKA/COFFEE/NAVY
+6761|Sac porté épaule|15,5|SACS À MAIN|Synthétique||517||BLACK/TAUPE/CAMEL/PRUNE/GREEN/NAVY/COFFEE
+6762|Sac porté épaule|15,5|SACS À MAIN|Synthétique||517||BLACK/TAUPE/CAMEL/GREEN/PRUNE/COFFEE/NAVY
+6763|Sac porté épaule|15|SACS À MAIN|Synthétique||500||BLACK/TAUPE/CAMEL/GREEN/PRUNE/COFFEE/NAVY
+6771|Sac à main bi-matière moumoute|14,5|SACS À MAIN|Moumoute|MATIERE MOUMOUTE ET DOUDOUNE|483||BLACK/CAMEL/MOKA/COFFEE
+6772|Sac bowling bi-matière moumoute|15,5|SACS À MAIN|Moumoute|MATIERE MOUMOUTE ET DOUDOUNE|517||BLACK/CAMEL/MOKA/COFFEE
+6781|Besace avec oeillets|12|BESACES|Synthétique||400||BLACK/TAUPE/BROWN/CAMEL/COFFEE/PRUNE
+6782|Sac à main avec oeillets|11|SACS À MAIN|Synthétique||367||BLACK/TAUPE/CAMEL/BROWN/KAKI/PRUNE/COFFEE
+6791|Sac porté épaule réversible bi-matière moumoute avec pochette intérieure|16|SACS À MAIN|Moumoute||533||BLACK/CAMEL/BROWN/COFFEE
+7201|Sac porté épaule|14,5|SACS À MAIN|Synthétique||483||BLACK/TAUPE/CAMEL/MOKA/BROWN/COFFEE/KAKI
+7202|Besace demi-lune|13,5|BESACES|Synthétique||450||BLACK/CAMEL/TAUPE/BROWN/MOKA/COFFEE/KAKI
+7203|Besace épurée avec anse cloutée|13|BESACES|Synthétique||433||BLACK/CAMEL/TAUPE/KAKI/BROWN/MOKA/COFFEE
+7211|Sac porté épaule avec bandes cloutées et franges|15|SACS À MAIN|Synthétique||500||BLACK/TAUPE/CAMEL/MOKA/COFFEE
+7212|Sac porté épaule avec franges|14|SACS À MAIN|Synthétique||467||BLACK/TAUPE/CAMEL/MOKA/COFFEE
+7213|Besace à rabat avec franges|12,5|BESACES|Synthétique||417||BLACK/TAUPE/COFFEE/CAMEL/MOKA
+7221|Cabas porté main imprimé tressé, avec déco serrure|15|SACS À MAIN|Synthétique|LES SACS TRESSES|500||BLACK/KAKI/MOKA/PRUNE/BROWN
+7222|Sac porté main tressé avec porté-clé|15|SACS À MAIN|Synthétique|LES SACS TRESSES|500||BLACK/MOKA/KAKI/PRUNE/COFFEE/BROWN
+7223|Sac porté épaule tressé|15|SACS À MAIN|Synthétique|LES SACS TRESSES|500||BLACK/KAKI/MOKA/PRUNE/BROWN/COFFEE
+7224|Sac porté épaule tressé avec porte-clé|14,5|SACS À MAIN|Synthétique|LES SACS TRESSES|483||BLACK/MOKA/BROWN/COFFEE
+7225|Besace tressée|13|BESACES|Synthétique|LES SACS TRESSES|433||BLACK/MOKA/KAKI/BROWN/COFFEE
+11591|Cabas doudoune|16|SACS À MAIN|Doudoune|MATIERE MOUMOUTE ET DOUDOUNE|533||BLACK/GREY/GOLD/TAUPE/KAKI/GREEN/BLUE
+11594|Banane doudoune|14|SACS BANANES|Doudoune|MATIERE MOUMOUTE ET DOUDOUNE|467||BLACK/TAUPE/GREY/KAKI/BLUE
+13101|Sac format A4 avec compartiment ordinateur|15,5|FORMATS A4|Synthétique||517||BLACK
+19611|Sac réversible bi-matière moumoute, double sac|15|FORMATS A4|Moumoute|MATIERE MOUMOUTE ET DOUDOUNE|500||
+19612|Sac hobo bi-matière moumoute, double sac|15|SACS À MAIN|Moumoute|MATIERE MOUMOUTE ET DOUDOUNE|500||
+19622|Banane imprimé léopard toucher suédine|11,5|SACS BANANES|Synthétique|IMPRIMES ANIMAL|383||
+19631|Sac porté épaule format A4 clouté|15,5|FORMATS A4|Synthétique||517||BLACK/NAVY/KAKI/PRUNE/GREY
+19632|Sac bowling clouté|14,5|SACS À MAIN|Synthétique||483||
+19643|Besace avec 3 compartiments imprimés reptile|13|BESACES|Synthétique|IMPRIMES ANIMAL|433||
+19644|Banane irisée double zip imprimé python|10|SACS BANANES|Synthétique|IMPRIMES ANIMAL|333||TAUPE/CAMEL
+19645|Pochette à rabat irisée imprimé python|9|POCHETTES|Synthétique|IMPRIMES ANIMAL|300||
+19646|Pochette téléphone irisée imprimé python|8,5|POCHETTES TÉLÉPHONE|Synthétique|IMPRIMES ANIMAL|283||TAUPE/CAMEL/GREEN/NAVY/COFFEE
+19661|Besace en nylon imprimé léopard|13|BESACES|Synthétique|IMPRIMES ANIMAL|433||
+19662|Sac bandoulière avec rabat, imprimé léopard|13|BESACES|Synthétique|IMPRIMES ANIMAL|433||
+19663|Pochette bandoulière imprimé léopard|9,5|POCHETTES|Synthétique|IMPRIMES ANIMAL|317||
+19664|Pochette téléphone avec imprimé léopard|8,5|POCHETTES TÉLÉPHONE|Synthétique|IMPRIMES ANIMAL|283||CAMEL/COFFEE/PRUNE/KAKI
+19802|Sac porté épaule imitation croûte de cuir avec pochette intérieure et porté-clé|16,5|SACS À MAIN|Synthétique||550||BLACK/CAMEL/FAUVE/TAUPE/KAKI/MOKA/PRUNE/COFFEE/NAVY
+19804|Sac porté épaule avec pochette intérieure,  imitation croûte de cuir |15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/FAUVE/TAUPE/MOKA/PRUNE/COFFEE/KAKI/NAVY
+19805|Sac porté épaule imitation croûte de cuir |15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/FAUVE/TAUPE/MOKA/NAVY
+19806|Sac porté épaule imitation croûte de cuir avec pochette intérieure et porté-clé|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/FAUVE/TAUPE/MOKA/KAKI/PRUNE/COFFEE/NAVY
+19807|Sac bowling demi-lune en suédine avec bordures tressées|15,5|SACS À MAIN|Suédine||517||BLACK/CAMEL/TAUPE/FAUVE/KAKI/MOKA/COFFEE/NAVY
+19808|Sac porté épaule imitation croûte de cuir |15|SACS À MAIN|Synthétique||500||BLACK/TAUPE/CAMEL/FAUVE/MOKA/PRUNE/KAKI/COFFEE/NAVY
+19809|Sac bandoulière épuré imitation croûte de cuir avec fermeture et rabat|11,5|BESACES|Synthétique||383||BLACK/CAMEL/FAUVE/TAUPE/MOKA/COFFEE/NAVY
+19810|Besace imitation croûte de cuir multipoche avec rabat|12|BESACES|Synthétique||400||BLACK/CAMEL/MOKA/TAUPE/FAUVE/KAKI/PRUNE/COFFEE
+19811|Besace tressée sur les bords|14,5|SACS À MAIN|Synthétique||483||BLACK/FAUVE/CAMEL/TAUPE/KAKI/MOKA/COFFEE/NAVY
+19812|Sac bandoulière avec 3 compartiments|12|BESACES|Synthétique||400||BLACK/CAMEL/MOKA/KAKI/PRUNE/COFFEE
+19813|Banane imitation croûte de cuir en suédine double zip|10,5|SACS BANANES|Synthétique||350||BLACK/CAMEL/FAUVE
+19814|Besace imitation croûte de cuir|10|BESACES|Synthétique||333||BLACK/CAMEL/TAUPE/FAUVE/MOKA/COFFEE/NAVY
+19815|Besace imitation croûte de cuir à compartiments séparés|9,5|BESACES|Synthétique||317||BLACK/CAMEL/FAUVE/TAUPE/MOKA/KAKI/COFFEE/NAVY
+19816|Pochette téléphone façon suédine|9,5|BESACES|Synthétique||317||BLACK/CAMEL/FAUVE/TAUPE/MOKA/KAKI/PRUNE/COFFEE/NAVY
+19817|Sac bandoulière épuré imitation croûte de cuir avec fermeture et rabat|9|BESACES|Synthétique||300||BLACK/CAMEL/FAUVE/TAUPE/MOKA/KAKI/PRUNE/COFFEE/NAVY
+19821|Sac porté épaule avec pochette intérieure, en suédine|16|SACS À MAIN|Suédine|LES "SUÉDINE"|533||BLACK/CAMEL/TAUPE/MOKA/KAKI/PRUNE/COFFEE/NAVY
+19822|Sac porté épaule en suédine façon patchwork|15,5|SACS À MAIN|Suédine|LES "SUÉDINE"|517||BLACK/CAMEL/TAUPE/PRUNE/MOKA/COFFEE/NAVY
+19823|Sac porté épaule en suédine|15,5|SACS À MAIN|Suédine||517||BLACK/CAMEL/TAUPE/MOKA/KAKI/PRUNE/COFFEE/NAVY
+19824|Sac porté épaule en suédine façon patchwork|14,5|SACS À MAIN|Suédine|LES "SUÉDINE"|483||BLACK/CAMEL/TAUPE/MOKA/KAKI/PRUNE/COFFEE/NAVY
+19831|Sac porté épaule en suédine format A4, multipoche|15,5|FORMATS A4|Suédine||517||BLACK/CAMEL/MOKA/TAUPE/PRUNE/COFFEE/NAVY
+19832|Besace multipoche en suédine|15,5|BESACES|Suédine||517||BLACK/CAMEL/MOKA/TAUPE/KAKI/PRUNE/COFFEE/NAVY
+19833|Besace multipoche en suédine|15|BESACES|Suédine||500||BLACK/TAUPE/CAMEL/MOKA/PRUNE/COFFEE/NAVY/KAKI
+19834|Besace multipoche en suédine|14|BESACES|Suédine||467||BLACK/CAMEL/MOKA/TAUPE/COFFEE/PRUNE/NAVY
+19841|Sac porté épaule|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/PRUNE/BROWN/GREY/KAKI/COFFEE/NAVY
+19842|Sac porté épaule quadrillé|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/GREY/PRUNE/KAKI/BROWN/COFFEE/NAVY
+19843|Sac porté épaule quadrillé|15|SACS À MAIN|Synthétique||500||BLACK/CAMEL/BROWN/PRUNE/GREY/KAKI/COFFEE/NAVY
+19844|Besace quadrillé|13,5|BESACES|Synthétique||450||BLACK/CAMEL/PRUNE/BROWN/KAKI/GREY/COFFEE/NAVY
+19845|Besace quadrillé|13|BESACES|Synthétique||433||BLACK/CAMEL/GREY/PRUNE/BROWN/KAKI/COFFEE/NAVY
+19846|Pochette avec motif géométrique|9,5|POCHETTES|Synthétique||317||BLACK/CAMEL/GREY/BROWN/COFFEE/KAKI/NAVY
+19851|Sac porté épaule avec rabat clouté|16|SACS À MAIN|Synthétique||533||BLACK/CAMEL/TAUPE/PRUNE/KAKI/COFFEE/NAVY
+19852|Besace avec rabat clouté|15,5|BESACES|Synthétique||517||BLACK/TAUPE/CAMEL/KAKI/PRUNE/COFFEE/NAVY
+19853|Besace avec poche devant cloutée|13,5|BESACES|Synthétique||450||BLACK/TAUPE/CAMEL/KAKI/COFFEE/NAVY
+19854|Pochette cloutée|12|POCHETTES|Synthétique||400||BLACK/TAUPE/CAMEL/KAKI/COFFEE/PRUNE/NAVY
+19855|Besace à double compartiments avec rabat clouté|12|BESACES|Synthétique||400||BLACK/TAUPE/CAMEL/KAKI/COFFEE/NAVY
+19856|Besace à rabat clouté|9,5|BESACES|Synthétique||317||BLACK/TAUPE/CAMEL/KAKI/PRUNE/COFFEE/NAVY
+19861|Sac porté épaule avec porte-clé et pochette intérieure|15|SACS À MAIN|Synthétique||500||BLACK/CAMEL/TAUPE/KAKI/COFFEE/VIOLINE/BROWN/NAVY
+19862|Sac porté épaule avec porte-clé, compartiments séparés|15|SACS À MAIN|Synthétique|DOUBLES SACS|500||BLACK/CAMEL/BROWN/VIOLINE/NAVY/COFFEE
+19863|Sac porté épaule avec pompon|14,5|SACS À MAIN|Synthétique||483||BLACK/CAMEL/TAUPE/BROWN/KAKI/NAVY/VIOLINE/COFFEE
+19864|Sac porté épaule avec porte-clé et pochette intérieure|14,5|SACS À MAIN|Synthétique||483||BLACK/CAMEL/KAKI/TAUPE/BROWN/VIOLINE/COFFEE/NAVY
+19871|Sac porté épaule avec pochette intérieure et porte-monnaie|15|SACS À MAIN|Synthétique||500||BLACK/CAMEL/MOKA/GREY/PRUNE/COFFEE/PETROLE
+19872|Sac porté épaule imitation croûte de cuir, avec pochette intérieure et porte-clé|15|SACS À MAIN|Synthétique||500||BLACK/GREY/CAMEL/MOKA/KAKI/PRUNE/COFFEE/PETROLE
+19881|Sac porté épaule|14,5|SACS À MAIN|Synthétique||483||BLACK/CAMEL/MOKA/BROWN/TAUPE/PRUNE/COFFEE
+19882|Sac porté épaule avec pochette intérieure|15,5|SACS À MAIN|Synthétique||517||BLACK/TAUPE/CAMEL/BROWN/PRUNE/COFFEE
+19883|Sac porté épaule avec pochette intérieure|15,5|SACS À MAIN|Synthétique||517||BLACK/CAMEL/TAUPE/BROWN/MOKA/PRUNE/COFFEE
+19884|Besace avec rabat, bandoulière cloutée|14|BESACES|Synthétique||467||BLACK/CAMEL/PRUNE
+19891|Sac porté épaule, anses réglable|15|SACS À MAIN|Synthétique||500||BLACK/CAMEL/MOKA/PRUNE/COFFEE/BROWN/GREEN/NAVY
+19892|Sac porté épaule|15|SACS À MAIN|Synthétique||500||BLACK/CAMEL/MOKA/COFFEE/NAVY
+19893|Sac porté épaule avec poche devant|14,5|SACS À MAIN|Synthétique||483||BLACK/CAMEL/MOKA/BROWN/COFFEE/PRUNE/GREEN/NAVY
+19894|Besace avec double poches devant|13,5|BESACES|Synthétique||450||BLACK/CAMEL/MOKA/BROWN/COFFEE/NAVY
+19895|Besace à rabat avec pompon|13|BESACES|Synthétique||433||BLACK/MOKA/CAMEL/BROWN/COFFEE/NAVY/GREEN
+27511|Sac demi-lune porté épaule|14|SACS À MAIN|Synthétique||467||BLACK/MOKA/TAUPE/KAKI/PRUNE/NAVY
+27571|Sac seau, anse léopard, toucher suédine|15|SACS À MAIN|Suédine||500||BLACK/CAMEL/KAKI
+27641|Sac porté épaule A4 poche latérale|16,5|FORMATS A4|Synthétique||550||BLACK/GREY
+27651|Sac porté épaule avec tresses format A4|15,5|FORMATS A4|Synthétique||517||BLACK/MOUTARDE/TAUPE/NAVY
+27652|Sac bowling format A4|15,5|FORMATS A4|Synthétique||517||BLACK/CAMEL/TAUPE/BROWN/KAKI/COFFEE/NAVY
+27661|Sac porté épaule format A4|15,5|FORMATS A4|Synthétique||517||BLACK/TAUPE/CAMEL/SABLE/COFFEE/KAKI/NAVY
+27662|Sac porté épaule format A4|15,5|FORMATS A4|Synthétique||517||BLACK/TAUPE/SABLE/CAMEL/COFFEE/NAVY/KAKI
+27663|Sac porté épaule clouté avec pompon|15,5|SACS À MAIN|Synthétique||517||BLACK/TAUPE/SABLE/CAMEL/KAKI/COFFEE/NAVY
+27664|Besace|13,5|BESACES|Synthétique||450||BLACK/TAUPE/CAMEL/SABLE/KAKI/COFFEE/NAVY
+27665|Pochette fourni avec longue bandoulière et lanière|10|POCHETTES|Synthétique||333||BLACK/TAUPE/SABLE/CAMEL/COFFEE/NAVY/KAKI
+27671|Sac avec oeillets|16|SACS À MAIN|Synthétique||533||BLACK/TAUPE/CAMEL/BROWN/KAKI/PRUNE/COFFEE
+27672|Sac porté épaule avec oeillets format A4|15,5|FORMATS A4|Synthétique||517||BLACK/TAUPE/BROWN/KAKI/CAMEL/PRUNE/COFFEE
+27673|Sac porté épaule demi-lune avec oeillets|14,5|SACS À MAIN|Synthétique||483||BLACK/KAKI/BROWN/TAUPE/CAMEL/PRUNE/COFFEE
+27674|Besace avec oeillets|13|BESACES|Synthétique||433||BLACK/TAUPE/BROWN/CAMEL/KAKI/PRUNE/COFFEE
+27681|Sac porté épaule format A4 façon suédine|15,5|FORMATS A4|Synthétique||517||BLACK/TAUPE/BROWN/CAMEL/PRUNE/KAKI/COFFEE
+27691|Sac bowling format A4|15,5|FORMATS A4|Synthétique||517||BLACK
+27692|Sac porté épaule format A4|15,5|FORMATS A4|Synthétique||517||BLACK/TAUPE/CAMEL/KAKI/COFFEE/PRUNE/NAVY
+27701|Sac porté épaule en vernis souple python format A4|16,5|FORMATS A4|Synthétique||550||BLACK/CAMEL/PRUNE/BROWN/KAKI
+27702|Sac porté épaule en vernis souple python|15|SACS À MAIN|Synthétique||500||BLACK/CAMEL/PRUNE/BROWN/COFFEE/KAKI
+27703|Sac bowling en vernis souple python|15|SACS À MAIN|Synthétique||500||BLACK/COFFEE/KAKI
+27704|Sac demi-lune en vernis souple python, anse réglable|14,5|SACS À MAIN|Synthétique||483||BLACK/BROWN/COFFEE/KAKI
+27705|Besace en vernis souple python avec pochette intérieure|14|BESACES|Synthétique||467||BLACK/BROWN/KAKI/COFFEE
+27706|Besace avec rabat en vernis souple python|13|BESACES|Synthétique||433||BLACK/PRUNE/BROWN/COFFEE/KAKI
+27711|Sac porté épaule format A4|15,5|FORMATS A4|Synthétique||517||BLACK/BROWN/CAMEL/TAUPE/COFFEE/NAVY
+27712|Sac bowling porté épaule|14,5|SACS À MAIN|Synthétique||483||BLACK/CAMEL/TAUPE/BROWN/COFFEE/NAVY
+27721|Sac porté épaule tressé format A4 avec pochette intérieure|18,5|FORMATS A4|Synthétique|LES SACS TRESSES|617||BLACK/TAUPE/CAMEL/BROWN/PRUNE/COFFEE/GREEN
+27722|Sac porté épaule tressé format A4 avec pochette intérieure|18,5|FORMATS A4|Synthétique|LES SACS TRESSES|617||BLACK/BROWN/NAVY
+27723|Sac hobo porté épaule tressé avec pochette intérieure|18,5|SACS À MAIN|Synthétique|LES SACS TRESSES|617||BLACK/TAUPE/CAMEL/BROWN/GREEN
+27724|Cabas tressé avec pochette intérieure|18|SACS À MAIN|Synthétique|LES SACS TRESSES|600||BLACK/CAMEL/TAUPE/GREEN/BROWN/PRUNE/COFFEE/NAVY
+27725|Sac hobo porté épaule tressé avec pochette intérieure|15,5|SACS À MAIN|Synthétique|LES SACS TRESSES|517||BLACK/BROWN/NAVY
+27726|Sac porté épaule tressé avec pochette intérieure|15,5|SACS À MAIN|Synthétique|LES SACS TRESSES|517||BLACK/CAMEL/TAUPE/NAVY/COFFEE/BROWN
+27727|Besace tressé avec porté-clé|14,5|BESACES|Synthétique|LES SACS TRESSES|483||
+27728|Sac porté épaule tressé avec pochette intérieure|15,5|SACS À MAIN|Synthétique|LES SACS TRESSES|517||BLACK/TAUPE/CAMEL/BROWN/NAVY/COFFEE
+27729|Sac bowling tressé|15,5|SACS À MAIN|Synthétique|LES SACS TRESSES|517||BLACK/CAMEL/TAUPE/BROWN/COFFEE
+32821|Sac cabas, effet cuir épais|15|SACS À MAIN|Synthétique||500||
+32832|Sac cabas, effet glacé|15|SACS À MAIN|Synthétique||500||
+88121|Sac porté épaule avec surpiqûres effet délavé|15,5|SACS À MAIN|Synthétique||517||
+88122|Besace à rabat effet délavé|14|BESACES|Synthétique||467||
+88141|Sac baguette tressé|15,5|SACS À MAIN|Synthétique||517||
+88162|Sac hobo|17,5|SACS À MAIN|Synthétique||583||
+88163|Sac hobo clouté|15,5|SACS À MAIN|Synthétique||517||
+88164|Sac porté épaule multipoche|16|SACS À MAIN|Synthétique||533||
+88165|Besace avec 2 poches devant|14|BESACES|Synthétique||467||
+88166|Sac cabas clouté|15,5|SACS À MAIN|Synthétique||517||
+88167|Besace cloutée|13,5|BESACES|Synthétique||450||
+88168|Besace à rabat clouté|12|BESACES|Synthétique||400||BLACK/CAMEL/GREY
+88169|Pochette téléphone cloutée|9,5|POCHETTES TÉLÉPHONE|Synthétique||317||TAUPE/CAMEL/GREY
+88321|Sac shopping clouté en suédine|16|SACS À MAIN|Suédine||533||BLACK/CAMEL/TAUPE/COFFEE
+88322|Sac porté épaule clouté en suédine|15|SACS À MAIN|Suédine||500||BLACK/CAMEL/TAUPE/MOKA/COFFEE/PRUNE/KAKI
+88323|Sac besace clouté en suédine|14|SACS À MAIN|Suédine||467||BLACK/CAMEL/TAUPE/MOKA/COFFEE
+88331|Sac baguette tressé avec pochette intérieure en suédine|16|SACS À MAIN|Synthétique|LES SACS TRESSES|533||BLACK/CAMEL/TAUPE/MOKA/COFFEE/PRUNE/NAVY
+88332|Sac porté épaule tressé|15|SACS À MAIN|Synthétique|LES SACS TRESSES|500||BLACK/CAMEL/TAUPE/MOKA/KAKI/COFFEE/PRUNE/NAVY
+88341|Sac porté épaule avec franges en suédine|15,5|SACS À MAIN|Suédine||517||BLACK/CAMEL/MOKA
+88342|Sac porté épaule avec franges en suédine|13,5|SACS À MAIN|Suédine||450||BLACK/CAMEL/MOKA/TAUPE/COFFEE
+88351|Sac porté épaule avec motif en suédine|16|SACS À MAIN|Suédine||533||BLACK/CAMEL/PRUNE/MOKA/NAVY/COFFEE/KAKI
+88352|Sac hobo avec motif en suédine|15,5|SACS À MAIN|Suédine||517||BLACK/CAMEL/MOKA/PRUNE/NAVY
+88361|Sac ajouré avec franges et pochette intérieure|17|SACS À MAIN|Synthétique||567||BLACK/TAUPE/CAMEL/COFFEE
+88362|Sac porté épaule ajouré avec franges|16|SACS À MAIN|Synthétique||533||BLACK/CAMEL/TAUPE/COFFEE
+88363|Besace ajouré avec franges|15|BESACES|Synthétique||500||BLACK/CAMEL/TAUPE/COFFEE
+88371|Sac porté épaule bi-matière moumoute|16|SACS À MAIN|Suédine|MATIERE MOUMOUTE ET DOUDOUNE|533||BLACK/CAMEL/MOKA/TAUPE/COFFEE/KAKI/BROWN
+88372|Sac porté épaule bi-matière moumoute|15|SACS À MAIN|Suédine|MATIERE MOUMOUTE ET DOUDOUNE|500||BLACK/MOKA/TAUPE/CAMEL/COFFEE/BROWN
+88381|Sac porté épaule|15,5|SACS À MAIN|Synthétique||517||BLACK/BROWN/CAMEL/PRUNE/COFFEE/NAVY
+88382|Sac porté épaule|15|SACS À MAIN|Synthétique||500||BLACK/BROWN/CAMEL/PRUNE/COFFEE/NAVY
+88383|Sac porté épaule|14,5|SACS À MAIN|Synthétique||483||BLACK/BROWN/COFFEE/NAVY
+88391|Cabas porté main|15,5|SACS À MAIN|Synthétique||517||BLACK/TAUPE/SABLE/CAMEL/COFFEE/PRUNE/NAVY
+88392|Sac hobo|14|SACS À MAIN|Synthétique||467||BLACK/TAUPE/SABLE/CAMEL/PRUNE/COFFEE/NAVY
+88401|Sac cabas porté épaule|16|SACS À MAIN|Synthétique||533||BLACK/TAUPE/CAMEL/BROWN/PRUNE/KAKI/COFFEE/NAVY
