@@ -54,3 +54,6 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Décision de Loïc (06/12/2026) : pour l'instant, ne jamais afficher les références des sacs (6705, A-781…) dans les textes visibles du site ni sur Instagram. Nommer les sacs par leur forme et leur couleur (« La besace cloutée », « couleur camel »).
 
 - Étoile du nom (demande de Loïc, 08/12/2026) : l'étoile doit toujours être nettement détachée du i, jamais collée, y compris dans les titres en capitales (règle CSS `.istar`, avec un réglage plus haut pour les titres en majuscules). Vérifier à l'œil après tout changement de police ou de taille.
+
+## Pages saisonnières (référencement)
+- `collection-hiver.html` et `idees-cadeaux-noel.html` : pages de saison créées le 13/12/2026 pour Google. Mots clés uniquement dans les balises (title, description, alt, données structurées), jamais en liste à l'écran ; texte visible dans le ton de la maison. Elles reprennent l'en-tête et le pied de page de `index.html` : après un changement d'en-tête ou de pied, les mettre à jour aussi. Retirer la page de Noël du pied de page et du sitemap après les fêtes, sans la supprimer.
