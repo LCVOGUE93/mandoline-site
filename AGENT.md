@@ -23,7 +23,7 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Jamais d'esprit « parisienne » ni « style parisien » : Mandoline s'adresse à toutes les femmes, partout, pas à un seul profil de cliente (règle de Loïc, 06/12/2026).
 - Héritage : Mandoline s'appuie sur 30 ans de savoir-faire en maroquinerie (fait donné par Loïc). Le bloc « Notre histoire » (#marque) raconte l'histoire validée par Loïc (atelier fondé par ses parents dans le Marais il y a 30 ans, fabricant, puis diffusion de ses collections, puis en ligne, reprise par leur fille) et l'origine du nom : ne pas le supprimer ni le réécrire sans validation. Ne rien ajouter d'autre (pas de dates, noms ou chiffres inventés).
 - Nom de marque : toujours « Mandoline » avec une étoile sur le i (règle de Loïc). Dans le HTML, écrire Mandol<span class="istar">ı</span>ne (i sans point + classe istar qui ajoute l'étoile). Pas de « MANDOLINE » en capitales comme logotype.
-- Photos du site : modèles cloutés de la collection 670X (assets hero, c1-c3, look, ig1-ig3). Ne pas remettre d'anciennes photos.
+- Photos du site : depuis janvier 2027, l'accueil montre la collection printemps-été (shooting du 23/12/2026, fichiers assets/pe-*.webp, préparés par /mnt/project-files/site/outils/photos_pe.py). Les photos d'hiver (hero, c1-c3, look, ig1-ig3, cat-*) restent pour la page collection-hiver.html. Ne pas remettre de photos d'hiver sur l'accueil.
 - Jamais de prix. Jamais de coefficient ou de marge de revente (pas de « x3 »).
 - Jamais le mot « cuir » ni aucune matière animale : les sacs sont 100 % synthétiques (depuis le 08/12/2026 : le présenter comme un choix positif, liberté de couleurs et de finitions, un sac pour chaque style chaque jour, la qualité tient à la forme et aux finitions ; ne jamais promettre de résistance à la pluie ni de durée, cela dépend des matières).
 - Ne jamais inventer de chiffre, d'avis client, de récompense, de délai ou d'adresse.
@@ -66,3 +66,5 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - Logo et signature du pied de page servis en WebP (`logo-mandoline-paris.webp`, `wordmark.webp`) ; les PNG restent pour les données structurées.
 - Chaque page de saison a sa propre image de partage (`assets/og-<page>.jpg`, 1200×630). Mettre à jour `lastmod` du sitemap à chaque changement de contenu.
 - `404.html` : page d'erreur à la charte, non indexée.
+
+- Collection printemps-été (demande de Loïc, 30/12/2026) : à partir du 4 janvier 2027, le site met en avant la collection printemps-été. Page `collection-printemps-ete.html` (générateur /mnt/project-files/site/outils/page_printemps.py), entrée de menu « Printemps-été » en premier (cognac), vignette #saison « Le printemps en douceur ». La page de Noël reste en ligne hors menu et hors sitemap.
