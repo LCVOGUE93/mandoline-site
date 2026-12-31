@@ -48,7 +48,8 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 
 ## Photos des catégories
 - Chaque photo de catégorie est validée par Loïc une par une avant mise en ligne. Ne jamais en ajouter ni en changer sans sa validation.
-- Validé le 06/12/2026 : Porté épaule = 6703 KAKI 1 (cat-epaule), Bandoulière = 6707 CAMEL 3 (cat-bandouliere), Porté main = 27728 BROWN 3 (cat-main), Cabas = 27671 CAMEL 4 (cat-cabas).
+- Validé le 31/12/2026 avec la mise en ligne du printemps-été : pe-cat-epaule (rose poudré), pe-cat-bandouliere (demi-lune vert amande), pe-cat-main (abricot au foulard), pe-cat-cabas (vert d'eau).
+- Hiver, validé le 06/12/2026 : Porté épaule = 6703 KAKI 1 (cat-epaule), Bandoulière = 6707 CAMEL 3 (cat-bandouliere), Porté main = 27728 BROWN 3 (cat-main), Cabas = 27671 CAMEL 4 (cat-cabas).
 
 ## Références produits
 - Décision de Loïc (06/12/2026) : pour l'instant, ne jamais afficher les références des sacs (6705, A-781…) dans les textes visibles du site ni sur Instagram. Nommer les sacs par leur forme et leur couleur (« La besace cloutée », « couleur camel »).
