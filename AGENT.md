@@ -69,3 +69,5 @@ Il ne touche ni à la structure, ni aux couleurs, ni aux polices, ni au logo, ni
 - `404.html` : page d'erreur à la charte, non indexée.
 
 - Collection printemps-été (demande de Loïc, 30/12/2026) : à partir du 4 janvier 2027, le site met en avant la collection printemps-été. Page `collection-printemps-ete.html` (générateur /mnt/project-files/site/outils/page_printemps.py), entrée de menu « Printemps-été » en premier (cognac), vignette #saison « Le printemps en douceur ». La page de Noël reste en ligne hors menu et hors sitemap.
+
+- Page showroom (accord de Loïc, 01/01/2027, pour la recherche « Mandoline Aubervilliers ») : `showroom-aubervilliers.html` (générateur /mnt/project-files/site/outils/page_showroom.py, à relancer après un changement d'en-tête ou de pied). Les liens « Showroom » du site pointent dessus. N'y mettre que des faits donnés par Loïc (adresse, horaires, email, accueil des professionnels) : pas de téléphone, d'accès en transport ni de photo des lieux tant qu'il ne les a pas fournis.
